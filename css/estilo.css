@@ -1,0 +1,143 @@
+/* estilo principal de index */
+@import url(fontello.css);
+@import url(menu.css);
+@import url(banner.css);
+@import url(fotos.css);
+@import url(lugares.css);
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style: none;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    /* background-color: beige; */
+}
+
+main{
+    width: 100%;
+    height: auto;
+    margin-top: 0.5%;
+    background-color: beige;
+}
+
+header{
+    width: 100%;
+    height: auto;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+}
+
+h1{
+    float: left;
+    margin: 2%;
+}
+
+h2{
+    color: #259558;
+}
+
+h3{
+    text-align: center;
+}
+
+hr{
+    border: 0.1em solid #333;
+}
+
+.contenedor{
+    width: 98%;
+    height: auto;
+    margin: auto;
+    padding: 1em;
+    text-align: center;
+}
+
+section{
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+#zonas h2{
+    color: #259558;
+}
+
+#zonas p{
+    width: 80%;
+    height: auto;
+    margin: auto;
+    text-align: justify;
+    padding: 1em;
+    color: #259558;
+}
+
+footer {
+    width: 100%;
+    padding: 2%;
+    color: #259558;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+footer p{
+    font-size: 1.5em;
+    padding: 1.5em;
+    color: #259558;
+    font-weight: bold;
+    text-align: center;
+}
+
+footer h4{
+    color: #259558;
+}
+
+footer img{
+    width: 40%;
+}
+
+.copy a{
+    text-align: center;
+    font-size: 1.2em;
+    color: #259558;
+}
+
+.sociales{
+    width: 100%;
+    text-align: center;
+    font-size: 28px;
+    padding: 1em;
+}
+
+.sociales a{
+    font-size: 2.5em;
+    color: #259558;
+}
+
+/* ajuste del estilo a partir 1024px */
+
+@media (min-width: 1024px){
+    .contenedor{
+        width: 80%;
+    }
+    footer img{
+        max-width: 30%;
+    }
+}
+
+@media (max-width: 1024px){
+    #banner{
+        width: 100%;
+        height: 60%;
+        margin: auto;
+    }
+}

@@ -1,0 +1,84 @@
+/* estilo de la sección banner */
+
+#banner{
+    position: relative;
+    /* background-color: tomato */
+}
+
+#banner img{
+    width: 100%;
+    height: auto;
+    margin-top: 7%;
+}
+
+#banner .letraBanner{
+    position: absolute;
+    top: 30%;
+    left: 18%;
+    color: white;
+    transform: translateX(-50%) translateY(-50%);
+}
+
+#banner .letraBanner h4{
+    font-size: 1.3em;
+    color: wheat;
+    text-align: left;
+}
+
+#banner a{
+    width: 100px;
+    display: block;
+    margin: 0.7em;
+    padding: 0.5em;
+    color: wheat;
+    text-decoration: none;
+    border: 0.1em solid wheat;
+}
+
+#banner a:hover{
+    background: rgba(51, 51, 51, 0.5);
+}
+
+/* este banner es de uno de los multiPage */
+#fotos2 #banner a{
+    width: 100px;
+    display: block;
+    margin: auto;
+    padding: 4%;
+    color: wheat;
+    border: 0.1em solid wheat;
+}
+
+#fotos2 #banner a:hover{
+    background: rgba(106, 116, 63, 0.8);
+}
+
+/* ajuste del banner a partir de 1024px */
+@media (max-width: 1024px){
+    #banner .letraBanner{
+        top: 40%;
+        left: 20%;
+        font-size: 89%;
+        transform: translateX(-50%) translateY(-50%);
+    }
+}
+
+/* ajuste del banner a partir de 768px */
+@media(max-width: 768px){
+    #banner .letraBanner{
+        font-size: 80%;
+        top: 35%;
+        left: 30%;
+        transform: translateX(-50%) translateY(-50%);
+    }
+}
+
+/* ajuste del banner a partir de 480px */
+@media(max-width: 620px){
+    #banner .letraBanner{
+        font-size: 55%;
+        top: 40%;
+        left: 20%;
+        transform: translateX(-50%) translateY(-50%);
+    }
+}

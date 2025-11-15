@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    width: 100%;
+    height: auto;
+    margin: auto;
+    background-color: beige;
+}
+
+.contenedorB{
+    width: 100%;
+    height: auto;
+    margin-top: 3%;
+    display: flex; /* las cajas quedan en linea */
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedorC{
+    width: 100%;
+    height: auto;
+    margin-top: 3%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedorB h3{
+    margin: 2% 0;
+    text-align: left;
+}
+
+.contenedorB p{
+    font-size: 1em;
+    text-align: justify;
+}
+
+.cuadro{
+    width: 48%;
+    margin: auto;
+}
+
+.cuadro img{
+    width: 100%;
+    height: 60%;
+    margin: auto;
+}
+
+
+.cuadro2 p{
+    margin: 0 30px 15px;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+}
+
+.contenedorC h2, h3{
+    margin: 2%;
+    text-align: right;
+}
+
+.contenedorC p{
+    font-size: 1em;
+    text-align: justify;
+}
+
+.cuadro ul{
+    padding: 3%;
+    font-size: 1em;
+}
+
+.cuadro li{
+    padding: 0.4%;
+}
+
+.cuadro button{
+    margin: auto;
+    display: block;
+    background-color: #000000;
+    color: white;
+    border-radius: 15px;
+    padding: 0.5% 3%;
+}
+
+.anuncio {
+    width: 100%;
+    height: auto;
+    padding: 3% 0;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    background: #333;
+    color: white;
+}
+
+.anuncio h2{
+    font-size: 3em;
+    font-style: italic;
+}
+
+.anuncio h3{
+    font-style: italic;
+}
+
+.anuncio h4{
+        font-size: 2em;
+        font-weight: 400;
+        margin: 2% 0;
+        padding: 1%;
+        font-family: inherit;
+    }
+
+.anuncio p{
+    margin: 2% 0;
+    font-size: 1.5em;
+    font-weight: 400;
+    font-family: inherit;
+}
+
+#boton{
+    margin-top: 1%;
+    font-size: 1.3em;
+    background-color: #259558;
+    color: white;
+    border-radius: 20px;
+    padding: 0.5% 3%; 
+}
+
+/* ajustando desde @media */
+
+@media (max-width: 1100px){
+    .contenedorB{
+        margin-top: 5%;
+        display: block;
+    }
+
+    .cuadro{
+        width: 90%;
+        margin: auto;
+    }
+    .cuadro img{
+        width: 100%;
+        margin: auto;
+    }
+
+    .cuadro ul{
+        margin-top: 4%;
+        text-align: left;
+    }
+
+    .cuadro button{
+        font-size: 1.4em;
+        margin-top: 2%;
+        background-color: #000000;
+        color: white;
+        border-radius: 15px;
+        padding: 0.5% 3%;
+
+    }
+
+    .contenedorC{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .anuncio{
+        margin-top: 1%;
+        padding: 2%;
+        font-style: italic;
+    }
+
+    .anuncio h3{
+        margin-top: 1%;
+        font-size: 1.2em;
+    }
+
+    .anuncio h4{
+        font-size: 2em;
+        font-weight: 400;
+        margin: 2% 0;
+        padding: 1%;
+        font-family: inherit;
+    }
+}
